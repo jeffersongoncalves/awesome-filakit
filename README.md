@@ -31,7 +31,7 @@
 | [**Quebec Kit v5**](https://github.com/jeffersongoncalves/quebeckitv5) | `5.12.3` | 1 | ⭐ 2 |
 | [**Service Desk Kit v5**](https://github.com/jeffersongoncalves/servicedeskkitv5) | `5.12.3` | 48 | ⭐ 11 |
 | [**Team Kit v5**](https://github.com/jeffersongoncalves/teamkitv5) | `5.12.3` | 166 | ⭐ 16 |
-| [**US Privacy Kit v5**](https://github.com/jeffersongoncalves/usprivacykitv5) | `5.12.3` | 4 | ⭐ 2 |
+| [**US Privacy Kit v5**](https://github.com/jeffersongoncalves/usprivacykitv5) | `5.12.3` | 4 | ⭐ 3 |
 
 ## Legacy v4
 

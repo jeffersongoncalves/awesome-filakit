@@ -43,7 +43,7 @@
 | [**Evolution Kit v4**](https://github.com/jeffersongoncalves/evolutionkitv4) | `4.17.3` | 57 | ⭐ 10 |
 | [**Fila Kit v4**](https://github.com/jeffersongoncalves/filakitv4) | `4.14.0` | 69 | ⭐ 10 |
 | [**GDPR Kit v4**](https://github.com/jeffersongoncalves/gdprkitv4) | `4.17.3` | 2 | ⭐ 2 |
-| [**Help Desk Kit v4**](https://github.com/jeffersongoncalves/helpdeskkitv4) | `4.17.3` | 29 | ⭐ 6 |
+| [**Help Desk Kit v4**](https://github.com/jeffersongoncalves/helpdeskkitv4) | `4.17.3` | 30 | ⭐ 6 |
 | [**LGPD Kit v4**](https://github.com/jeffersongoncalves/lgpdkitv4) | `4.17.3` | 3 | ⭐ 2 |
 | [**MFA Kit v4**](https://github.com/jeffersongoncalves/mfakitv4) | `4.17.3` | 23 | ⭐ 10 |
 | [**Mobile Kit v4**](https://github.com/jeffersongoncalves/mobilekitv4) | `4.17.3` | 20 | ⭐ 21 |
@@ -73,4 +73,4 @@
 
 ---
 
-<sub>Generated from [`plugins.json`](https://github.com/jeffersongoncalves/jeffersongoncalves/blob/master/plugins.json) — updated on every change and daily. Last refreshed 2026-12-10. See every list on [my profile](https://github.com/jeffersongoncalves).</sub>
+<sub>Generated from [`plugins.json`](https://github.com/jeffersongoncalves/jeffersongoncalves/blob/master/plugins.json) — updated on every change and daily. Last refreshed 2026-12-11. See every list on [my profile](https://github.com/jeffersongoncalves).</sub>

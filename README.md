@@ -21,7 +21,7 @@
 | [**Editorial Theme Kit v5**](https://github.com/jeffersongoncalves/editorialthemev5) | `5.12.3` | 4 | ⭐ 4 |
 | [**Evolution Kit v5**](https://github.com/jeffersongoncalves/evolutionkitv5) | `5.12.3` | 23 | ⭐ 5 |
 | [**FilaFlux Kit v5**](https://github.com/jeffersongoncalves/filafluxkitv5) | `5.12.3` | 22 | ⭐ 16 |
-| [**Fila Kit v5**](https://github.com/jeffersongoncalves/filakitv5) | `5.11.2` | 297 | ⭐ 32 |
+| [**Fila Kit v5**](https://github.com/jeffersongoncalves/filakitv5) | `5.11.2` | 300 | ⭐ 33 |
 | [**GDPR Kit v5**](https://github.com/jeffersongoncalves/gdprkitv5) | `5.12.3` | 3 | ⭐ 2 |
 | [**Help Desk Kit v5**](https://github.com/jeffersongoncalves/helpdeskkitv5) | `5.12.3` | 41 | ⭐ 8 |
 | [**LGPD Kit v5**](https://github.com/jeffersongoncalves/lgpdkitv5) | `5.12.3` | 4 | ⭐ 2 |
@@ -30,7 +30,7 @@
 | [**Native Kit v5**](https://github.com/jeffersongoncalves/nativekitv5) | `5.12.3` | 21 | ⭐ 7 |
 | [**Quebec Kit v5**](https://github.com/jeffersongoncalves/quebeckitv5) | `5.12.3` | 1 | ⭐ 2 |
 | [**Service Desk Kit v5**](https://github.com/jeffersongoncalves/servicedeskkitv5) | `5.12.3` | 48 | ⭐ 11 |
-| [**Team Kit v5**](https://github.com/jeffersongoncalves/teamkitv5) | `5.12.3` | 166 | ⭐ 16 |
+| [**Team Kit v5**](https://github.com/jeffersongoncalves/teamkitv5) | `5.12.3` | 166 | ⭐ 17 |
 | [**US Privacy Kit v5**](https://github.com/jeffersongoncalves/usprivacykitv5) | `5.12.3` | 4 | ⭐ 3 |
 
 ## Legacy v4
@@ -73,4 +73,4 @@
 
 ---
 
-<sub>Generated from [`plugins.json`](https://github.com/jeffersongoncalves/jeffersongoncalves/blob/master/plugins.json) — updated on every change and daily. Last refreshed 2026-12-13. See every list on [my profile](https://github.com/jeffersongoncalves).</sub>
+<sub>Generated from [`plugins.json`](https://github.com/jeffersongoncalves/jeffersongoncalves/blob/master/plugins.json) — updated on every change and daily. Last refreshed 2026-12-14. See every list on [my profile](https://github.com/jeffersongoncalves).</sub>

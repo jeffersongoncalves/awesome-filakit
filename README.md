@@ -24,7 +24,7 @@
 | [**Fila Kit v5**](https://github.com/jeffersongoncalves/filakitv5) | `5.11.2` | 300 | ⭐ 33 |
 | [**GDPR Kit v5**](https://github.com/jeffersongoncalves/gdprkitv5) | `5.12.3` | 3 | ⭐ 2 |
 | [**Help Desk Kit v5**](https://github.com/jeffersongoncalves/helpdeskkitv5) | `5.12.3` | 41 | ⭐ 8 |
-| [**LGPD Kit v5**](https://github.com/jeffersongoncalves/lgpdkitv5) | `5.12.3` | 4 | ⭐ 2 |
+| [**LGPD Kit v5**](https://github.com/jeffersongoncalves/lgpdkitv5) | `5.12.3` | 4 | ⭐ 3 |
 | [**MFA Kit v5**](https://github.com/jeffersongoncalves/mfakitv5) | `5.12.3` | 20 | ⭐ 3 |
 | [**Mobile Kit v5**](https://github.com/jeffersongoncalves/mobilekitv5) | `5.12.3` | 16 | ⭐ 10 |
 | [**Native Kit v5**](https://github.com/jeffersongoncalves/nativekitv5) | `5.12.3` | 21 | ⭐ 7 |
@@ -38,7 +38,7 @@
 | Project | Version | Downloads | Stars |
 |:--|:--:|:--:|:--:|
 | [**Base Kit v4**](https://github.com/filakitphp/basev4) Contribution | `4.14.0` | 17 | ⭐ 4 |
-| [**CCPA Kit v4**](https://github.com/jeffersongoncalves/ccpakitv4) | `4.17.3` | 3 | ⭐ 2 |
+| [**CCPA Kit v4**](https://github.com/jeffersongoncalves/ccpakitv4) | `4.17.3` | 3 | ⭐ 3 |
 | [**Editorial Theme Kit v4**](https://github.com/jeffersongoncalves/editorialthemev4) | `4.17.3` | 2 | ⭐ 4 |
 | [**Evolution Kit v4**](https://github.com/jeffersongoncalves/evolutionkitv4) | `4.17.3` | 57 | ⭐ 10 |
 | [**Fila Kit v4**](https://github.com/jeffersongoncalves/filakitv4) | `4.14.0` | 69 | ⭐ 10 |
@@ -69,8 +69,8 @@
 | [**Quebec Kit v3**](https://github.com/jeffersongoncalves/quebeckitv3) | `3.3.59` | 2 | ⭐ 2 |
 | [**Service Desk Kit v3**](https://github.com/jeffersongoncalves/servicedeskkitv3) | `3.3.59` | 3 | ⭐ 4 |
 | [**Team Kit v3**](https://github.com/jeffersongoncalves/teamkit) | `3.3.59` | 5 | ⭐ 4 |
-| [**US Privacy Kit v3**](https://github.com/jeffersongoncalves/usprivacykitv3) | `3.3.59` | 4 | ⭐ 2 |
+| [**US Privacy Kit v3**](https://github.com/jeffersongoncalves/usprivacykitv3) | `3.3.59` | 4 | ⭐ 3 |
 
 ---
 
-<sub>Generated from [`plugins.json`](https://github.com/jeffersongoncalves/jeffersongoncalves/blob/master/plugins.json) — updated on every change and daily. Last refreshed 2026-12-16. See every list on [my profile](https://github.com/jeffersongoncalves).</sub>
+<sub>Generated from [`plugins.json`](https://github.com/jeffersongoncalves/jeffersongoncalves/blob/master/plugins.json) — updated on every change and daily. Last refreshed 2026-12-17. See every list on [my profile](https://github.com/jeffersongoncalves).</sub>

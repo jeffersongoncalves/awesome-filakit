@@ -20,9 +20,9 @@
 | [**CCPA Kit v5**](https://github.com/jeffersongoncalves/ccpakitv5) | `5.12.3` | 4 | ⭐ 2 |
 | [**Editorial Theme Kit v5**](https://github.com/jeffersongoncalves/editorialthemev5) | `5.12.3` | 4 | ⭐ 4 |
 | [**Evolution Kit v5**](https://github.com/jeffersongoncalves/evolutionkitv5) | `5.12.3` | 23 | ⭐ 5 |
-| [**FilaFlux Kit v5**](https://github.com/jeffersongoncalves/filafluxkitv5) | `5.12.3` | 22 | ⭐ 16 |
-| [**Fila Kit v5**](https://github.com/jeffersongoncalves/filakitv5) | `5.11.2` | 300 | ⭐ 33 |
-| [**GDPR Kit v5**](https://github.com/jeffersongoncalves/gdprkitv5) | `5.12.3` | 3 | ⭐ 2 |
+| [**FilaFlux Kit v5**](https://github.com/jeffersongoncalves/filafluxkitv5) | `5.12.3` | 22 | ⭐ 17 |
+| [**Fila Kit v5**](https://github.com/jeffersongoncalves/filakitv5) | `5.11.2` | 301 | ⭐ 33 |
+| [**GDPR Kit v5**](https://github.com/jeffersongoncalves/gdprkitv5) | `5.12.3` | 4 | ⭐ 2 |
 | [**Help Desk Kit v5**](https://github.com/jeffersongoncalves/helpdeskkitv5) | `5.12.3` | 41 | ⭐ 8 |
 | [**LGPD Kit v5**](https://github.com/jeffersongoncalves/lgpdkitv5) | `5.12.3` | 4 | ⭐ 3 |
 | [**MFA Kit v5**](https://github.com/jeffersongoncalves/mfakitv5) | `5.12.3` | 20 | ⭐ 3 |
@@ -73,4 +73,4 @@
 
 ---
 
-<sub>Generated from [`plugins.json`](https://github.com/jeffersongoncalves/jeffersongoncalves/blob/master/plugins.json) — updated on every change and daily. Last refreshed 2026-12-17. See every list on [my profile](https://github.com/jeffersongoncalves).</sub>
+<sub>Generated from [`plugins.json`](https://github.com/jeffersongoncalves/jeffersongoncalves/blob/master/plugins.json) — updated on every change and daily. Last refreshed 2026-12-18. See every list on [my profile](https://github.com/jeffersongoncalves).</sub>

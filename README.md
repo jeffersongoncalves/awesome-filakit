@@ -30,7 +30,7 @@
 | [**Native Kit v5**](https://github.com/jeffersongoncalves/nativekitv5) | `5.12.3` | 21 | ⭐ 7 |
 | [**Quebec Kit v5**](https://github.com/jeffersongoncalves/quebeckitv5) | `5.12.3` | 1 | ⭐ 2 |
 | [**Service Desk Kit v5**](https://github.com/jeffersongoncalves/servicedeskkitv5) | `5.12.3` | 48 | ⭐ 11 |
-| [**Team Kit v5**](https://github.com/jeffersongoncalves/teamkitv5) | `5.12.3` | 166 | ⭐ 17 |
+| [**Team Kit v5**](https://github.com/jeffersongoncalves/teamkitv5) | `5.12.3` | 167 | ⭐ 17 |
 | [**US Privacy Kit v5**](https://github.com/jeffersongoncalves/usprivacykitv5) | `5.12.3` | 4 | ⭐ 3 |
 
 ## Legacy v4
@@ -73,4 +73,4 @@
 
 ---
 
-<sub>Generated from [`plugins.json`](https://github.com/jeffersongoncalves/jeffersongoncalves/blob/master/plugins.json) — updated on every change and daily. Last refreshed 2026-12-19. See every list on [my profile](https://github.com/jeffersongoncalves).</sub>
+<sub>Generated from [`plugins.json`](https://github.com/jeffersongoncalves/jeffersongoncalves/blob/master/plugins.json) — updated on every change and daily. Last refreshed 2026-12-20. See every list on [my profile](https://github.com/jeffersongoncalves).</sub>

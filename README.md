@@ -21,7 +21,7 @@
 | [**Editorial Theme Kit v5**](https://github.com/jeffersongoncalves/editorialthemev5) | `5.12.3` | 4 | ⭐ 4 |
 | [**Evolution Kit v5**](https://github.com/jeffersongoncalves/evolutionkitv5) | `5.12.3` | 23 | ⭐ 5 |
 | [**FilaFlux Kit v5**](https://github.com/jeffersongoncalves/filafluxkitv5) | `5.12.3` | 22 | ⭐ 17 |
-| [**Fila Kit v5**](https://github.com/jeffersongoncalves/filakitv5) | `5.11.2` | 302 | ⭐ 33 |
+| [**Fila Kit v5**](https://github.com/jeffersongoncalves/filakitv5) | `5.11.2` | 303 | ⭐ 33 |
 | [**GDPR Kit v5**](https://github.com/jeffersongoncalves/gdprkitv5) | `5.12.3` | 4 | ⭐ 2 |
 | [**Help Desk Kit v5**](https://github.com/jeffersongoncalves/helpdeskkitv5) | `5.12.3` | 41 | ⭐ 8 |
 | [**LGPD Kit v5**](https://github.com/jeffersongoncalves/lgpdkitv5) | `5.12.3` | 4 | ⭐ 3 |
@@ -49,7 +49,7 @@
 | [**Mobile Kit v4**](https://github.com/jeffersongoncalves/mobilekitv4) | `4.17.3` | 20 | ⭐ 21 |
 | [**Native Kit v4**](https://github.com/jeffersongoncalves/nativekitv4) | `4.17.3` | 20 | ⭐ 5 |
 | [**Quebec Kit v4**](https://github.com/jeffersongoncalves/quebeckitv4) | `4.17.3` | 2 | ⭐ 2 |
-| [**Service Desk Kit v4**](https://github.com/jeffersongoncalves/servicedeskkitv4) | `4.17.3` | 9 | ⭐ 5 |
+| [**Service Desk Kit v4**](https://github.com/jeffersongoncalves/servicedeskkitv4) | `4.17.3` | 10 | ⭐ 5 |
 | [**Team Kit v4**](https://github.com/jeffersongoncalves/teamkitv4) | `4.17.3` | 51 | ⭐ 9 |
 | [**US Privacy Kit v4**](https://github.com/jeffersongoncalves/usprivacykitv4) | `4.17.3` | 3 | ⭐ 2 |
 
@@ -73,4 +73,4 @@
 
 ---
 
-<sub>Generated from [`plugins.json`](https://github.com/jeffersongoncalves/jeffersongoncalves/blob/master/plugins.json) — updated on every change and daily. Last refreshed 2026-12-20. See every list on [my profile](https://github.com/jeffersongoncalves).</sub>
+<sub>Generated from [`plugins.json`](https://github.com/jeffersongoncalves/jeffersongoncalves/blob/master/plugins.json) — updated on every change and daily. Last refreshed 2026-12-21. See every list on [my profile](https://github.com/jeffersongoncalves).</sub>

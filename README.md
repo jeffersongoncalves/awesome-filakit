@@ -37,7 +37,7 @@
 
 | Project | Version | Downloads | Stars |
 |:--|:--:|:--:|:--:|
-| [**Base Kit v4**](https://github.com/filakitphp/basev4) Contribution | `4.14.0` | 17 | ⭐ 4 |
+| [**Base Kit v4**](https://github.com/filakitphp/basev4) Contribution | `4.17.7` | 19 | ⭐ 4 |
 | [**CCPA Kit v4**](https://github.com/jeffersongoncalves/ccpakitv4) | `4.17.3` | 3 | ⭐ 3 |
 | [**Editorial Theme Kit v4**](https://github.com/jeffersongoncalves/editorialthemev4) | `4.17.3` | 2 | ⭐ 4 |
 | [**Evolution Kit v4**](https://github.com/jeffersongoncalves/evolutionkitv4) | `4.17.3` | 57 | ⭐ 10 |
@@ -57,7 +57,7 @@
 
 | Project | Version | Downloads | Stars |
 |:--|:--:|:--:|:--:|
-| [**Base Kit v3**](https://github.com/filakitphp/basev3) Contribution | `3.3.56` | 14 | ⭐ 2 |
+| [**Base Kit v3**](https://github.com/filakitphp/basev3) Contribution | `3.3.62` | 16 | ⭐ 2 |
 | [**CCPA Kit v3**](https://github.com/jeffersongoncalves/ccpakitv3) | `3.3.59` | 2 | ⭐ 2 |
 | [**Editorial Theme Kit v3**](https://github.com/jeffersongoncalves/editorialthemev3) | `3.3.59` | 2 | ⭐ 5 |
 | [**Fila Kit v3**](https://github.com/jeffersongoncalves/filakit) | `3.3.56` | 123 | ⭐ 13 |
@@ -73,4 +73,4 @@
 
 ---
 
-<sub>Generated from [`plugins.json`](https://github.com/jeffersongoncalves/jeffersongoncalves/blob/master/plugins.json) — updated on every change and daily. Last refreshed 2026-12-27. See every list on [my profile](https://github.com/jeffersongoncalves).</sub>
+<sub>Generated from [`plugins.json`](https://github.com/jeffersongoncalves/jeffersongoncalves/blob/master/plugins.json) — updated on every change and daily. Last refreshed 2026-12-28. See every list on [my profile](https://github.com/jeffersongoncalves).</sub>
